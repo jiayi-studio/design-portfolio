@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F2E7D5"><title>PRESS START</title>  <script type="module" crossorigin src="/design-portfolio/assets/index-BfpsLNt9.js"></script>
+  <link rel="stylesheet" crossorigin href="/design-portfolio/assets/index-DzIz6c-h.css">
+</head>
+<body data-state="ROOM">
+<header class="bar">
+  <span class="brand room-only">PRESS START</span><button id="back" class="game-only">返回房间</button>
+  <nav aria-label="站点导航">
+    <button id="enter" class="room-only">开始游戏</button><button id="about" class="room-only">关于我</button>
+    <button id="resume-download" class="room-only">下载简历</button>
+    <button id="map" class="game-only">地图</button><button id="directory">作品目录</button>
+    <button id="sound" aria-pressed="false">声音：关</button>
+    <button id="fullscreen" class="game-only" aria-pressed="false">全屏</button>
+    <button id="locale" aria-label="语言选择">中 / EN</button>
+    <div class="toolbar-setting game-only" id="bgm-shortcut-wrap">
+      <button id="bgm-shortcut" class="toolbar-setting-trigger" type="button" aria-label="背景音乐设置" aria-haspopup="true" aria-controls="bgm-shortcut-panel" aria-expanded="false">
+        <svg class="toolbar-setting-icon" viewBox="0 0 24 24" aria-hidden="true"></svg>
+      </button>
+      <div id="bgm-shortcut-panel" class="toolbar-setting-panel bgm-shortcut-panel" role="group" aria-label="背景音乐设置" hidden>
+        <div class="bgm-shortcut-heading"><span id="bgm-shortcut-title">背景音乐</span><button id="bgm-shortcut-toggle" class="project-link" type="button"></button></div>
+        <label class="bgm-shortcut-volume"><span id="bgm-shortcut-volume-label">音量</span><output id="bgm-shortcut-volume-value">80%</output>
+          <input id="bgm-shortcut-volume" type="range" min="0" max="100" step="1" value="80" aria-label="背景音乐音量">
+        </label>
+      </div>
+    </div>
+    <div class="toolbar-setting game-only" id="scene-time-shortcut-wrap">
+      <button id="scene-time-shortcut" class="toolbar-setting-trigger scene-time-trigger" type="button" aria-haspopup="true" aria-controls="scene-time-shortcut-panel" aria-expanded="false">
+        <svg class="toolbar-setting-icon" viewBox="0 0 24 24" aria-hidden="true"></svg><span id="scene-time-shortcut-label">自动</span>
+      </button>
+      <div id="scene-time-shortcut-panel" class="toolbar-setting-panel scene-time-shortcut-panel" role="menu" aria-label="场景时间" hidden></div>
+    </div>
+    <button id="pause" class="game-only">暂停</button>
+  </nav>
+</header>
+<main id="experience">
+  <div class="room"><div class="room-art"><img src="./room/home.png" alt="暖光下的童年房间和复古电视">
+    <section class="screen" aria-label="电视游戏">
+      <div id="game"></div><div class="scanlines"></div>
+      <div id="start" class="screen-menu">
+        <div class="title-art" aria-hidden="true"></div>
+        <h1 class="title-for-readers">PRESS START</h1>
+        <nav class="title-options" aria-label="电视主菜单">
+          <button id="play" class="selected" disabled>开始游戏</button>
+          <button id="choose-destination" disabled>选择目的地</button>
+          <button id="menu-directory">作品目录</button><button id="menu-about">关于我</button>
+        </nav>
+      </div>
+      <button id="preview" hidden></button><button id="terminal-prompt" hidden>[ E ] 电子导览</button><canvas id="travel-fade" hidden aria-hidden="true"></canvas><span id="arrival" hidden role="status"></span>
+    </section>
+  </div></div>
+  <div class="console game-only">
+    <p><kbd>A</kbd> / <kbd>D</kbd> 左右滑行 <kbd>Shift</kbd> 加速 <kbd>Space</kbd> 跳跃 <kbd>R</kbd> 攻击 <kbd>E</kbd> 查看作品或互动 <kbd>Esc</kbd> 暂停游戏</p>
+    <div class="touch" aria-label="触屏操作"><button data-hold="left">左</button><button data-hold="right">右</button><button data-hold="run">加速</button><button data-hold="jump">跳跃</button><button data-hold="attack">攻击</button><button id="inspect">互动</button></div>
+  </div>
+</main>
+<div id="project-layer" hidden>
+<section id="project" role="dialog" aria-modal="true" aria-labelledby="project-window-title">
+  <div class="project-window-bar">
+    <span id="project-window-title"></span>
+    <div class="project-window-actions">
+      <button id="project-locale" type="button" aria-label="语言选择" aria-haspopup="dialog">中 / EN</button>
+      <button id="project-maximize" type="button" aria-label="最大化作品窗口" aria-pressed="false" title="最大化"><span aria-hidden="true">□</span></button>
+      <button id="project-window-close" type="button" aria-label="关闭作品窗口" title="关闭"><span aria-hidden="true">×</span></button>
+    </div>
+  </div>
+  <header class="project-nav"><button id="project-directory">返回作品目录</button><button id="return">返回房间</button><span id="wander-nav-label" hidden>02 / SELECTED PROJECTS</span></header>
+  <article id="article" tabindex="0" aria-label="作品画册"></article>
+  <nav class="project-pager" aria-label="切换作品"><button id="previous">上一项目</button><span id="folio"></span><button id="next">下一项目</button></nav>
+</section>
+</div>
+<dialog id="lightbox" aria-label="放大图片"><button id="close-image" aria-label="关闭图片">×</button><button id="board-zoom" type="button" aria-pressed="false" hidden>缩放展板</button><img id="large-image" alt=""></dialog>
+<dialog id="dialog" aria-labelledby="dialog-title"><button id="close" aria-label="关闭">×</button><div id="details"></div></dialog></body></html>
+
+
+
+
